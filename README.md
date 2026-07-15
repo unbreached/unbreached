@@ -18,7 +18,6 @@ Sweden.
 
 - **[subverse](https://github.com/unbreached/subverse)** · External attack surface visualiser. Feed it domains, get a report-ready map with DNS, hosting, TLS, service fingerprint, and email posture.
 - **[pwnsh](https://github.com/unbreached/pwnsh)** · Multi-session reverse-shell handler with a proper TUI. Search, replay, persistence, PTY upgrades. For sanctioned pentests, CTFs, and labs.
-- **[ttypirate](https://github.com/unbreached/ttypirate)** · Attach to, hijack, or steal a running process's terminal. Friendly fork of reptyr with a dashboard. Authorized use only.
 
 ### Retro and scene
 
